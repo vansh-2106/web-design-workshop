@@ -72,7 +72,7 @@ A curated collection of HTML and CSS coursework, lab experiments, freeCodeCamp e
 | Type | Topic | File |
 |------|-------|------|
 | Assessment | Hotel Room Booking (MT2) | [`assessments/mt2-assessment/index.html`](assessments/mt2-assessment/index.html) |
-| Project | Multimedia Player | [`projects/multimedia-player/index.html`](projects/multimedia-player/index.html) |
+| Assessment | Multimedia Player (MT1-assesment) | [`projects/MT1-assesment/index.html`](projects/MT1-assesment/index.html) |
 
 ## Notes
 
